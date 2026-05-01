@@ -1,2 +1,4 @@
-# programming-fundamentals-1
-Repository for Programming Fundamentals I assignments
+Programming Fundamentals I
+Name: John Rajan
+Course: Programming Fundamentals I
+Semester: Spring 2026
